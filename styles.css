@@ -1,0 +1,202 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px; /* space between image and text */
+  padding: 40px;
+}
+.image-box img {
+  border-radius: 50%;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+
+}
+
+.text-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+
+h1 {
+  font-size: 3.5rem;
+  margin: 0;
+
+}
+.navbar {
+  background-color: whitesmoke;
+  padding: 10px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: black;
+  text-decoration: none;
+  padding: 8px 16px;
+  transition: background-color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  background-color: #555;
+  border-radius: 4px;
+}
+.page-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* spreads sections evenly */
+  height: 100vh; /* or more if you want scrollable content */
+
+}
+
+.button-56 {
+  background-color: lightpink;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 999px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  text-decoration: none; /* removes underline */
+  color: black;
+  display: inline-block;
+  transition: box-shadow 0.3s ease;
+}
+
+.button-56:hover {
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+  transform: translateY(-2px);
+}
+.button-group{
+  display: flex;
+  gap: 15px; /* space between buttons */
+  justify-content: center; /* center the row */
+  margin-top: 30px;
+}
+
+#home {
+  background-color: white;
+  padding: 100px 20px;
+  text-align: center;
+
+}
+#home Button
+{
+  background-color: lightpink;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  border-radius: 999px;
+  width: 100%;
+  max-width: 300px;
+  height: 3rem;
+
+}
+#about {
+  margin-top: 100px;
+  background-color: white;
+  padding: 100px 20px;
+  display: flex;
+
+}
+
+.aboutheader{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  max-width: 600px;     /* controls line length */
+  width: 100%;
+  text-align: center;   /* keeps it centered */
+  line-height: 1.5;     /* improves readability */
+
+}
+.akronimg {
+  padding-left: 100px;
+  padding-bottom: 50px;
+
+
+}
+.msulogo {
+  padding-top: 200px;
+
+}
+#Involvement{
+  margin-top: 100px;
+  background-color: white;
+  padding: 100px 20px;
+  display: flex;
+  flex-direction: row;
+}
+.involvementheader{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  text-align: center;   /* keeps it centered */
+  line-height: 1.5;
+
+}
+.involvement-row {
+  display: flex;
+  flex-wrap: wrap;           /* allows wrapping on smaller screens */
+  gap: 40px;                 /* space between items */
+  justify-content: center;   /* centers the row */
+  margin-top: 40px;
+}
+
+.involvement-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 250px;
+  text-align: center;
+  border-radius: 50%;
+}
+.box1{
+  display:flex;
+  flex-direction: column;
+  max-width: 250px;
+
+}
+.image2{
+  display:flex;
+  margin-left: 200px;
+
+}
+
+
+#projects {
+  background-color: #e6e6fa;
+  padding: 100px 20px;
+}
+
+#contact {
+  background-color: #fafad2;
+  padding: 100px 20px;
+}
+
+
